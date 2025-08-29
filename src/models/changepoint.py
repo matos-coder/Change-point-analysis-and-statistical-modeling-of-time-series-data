@@ -124,4 +124,4 @@ if __name__ == "__main__":
     visualize_changepoints(prices, trace, events_df=events)
     
     # Save results
-    trace.to_netcdf("results/change_point_trace.nc")
+    trace.to_netcdf("../../data/processed/results/change_point_trace.nc")
