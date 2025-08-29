@@ -109,8 +109,8 @@ def visualize_changepoints(prices_df, trace, events_df=None):
 
 if __name__ == "__main__":
     # Load data
-    prices = load_oil_prices('data/raw/BrentOilPrices.csv')
-    events = pd.read_csv('data/raw/events.csv')
+    prices = load_oil_prices('../../data/raw/BrentOilPrices.csv')
+    events = pd.read_csv('../..data/raw/events.csv')
     
     # Run analysis with 3 potential change points
     model, trace = bayesian_changepoint_model(prices['LogReturn'].values, n_changepoints=3)
